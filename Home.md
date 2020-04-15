@@ -1,0 +1,3 @@
+Welcome to the leave_manage wiki!
+
+This Project includes the feature of employee leave management ,which is a part of any hrms system.Here Employee can first sign up ,after signing up there account can be activated by the admin and employees can apply for their leave if there leave duration is greater than 2 days then they have to upload proper document.Admin can approve or decline employee leaves,the employee can recieve email upon their leave is declined or approved.also the employee can see the list of his/her leave list,the admin can search the onhold,declined or approved leaves and take neccesary action(approve/decline) against it. 
